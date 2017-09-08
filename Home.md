@@ -46,7 +46,10 @@ PluginRouterConfiguration.init(hostPackage, alias, context);
 
 	此兼容框架对远程插件的下载-安装提供了个简易的callbacks方案：使用UpdateRePluginCallbacks类。如果使用此方案的话。需要引入[UpdatePlugin](https://github.com/yjfnypeu/UpdatePlugin)进行使用。[UpdatePlugin](github.com/yjfnypeu/UpdatePlugin)框架是一款专用于灵活的对应用进行升级的库。具体使用方式请参考RePluginDemo文件夹下的实例代码
 
+### 更多你应该知道的事。。。
 
+- [混淆配置](https://github.com/yjfnypeu/Router-RePlugin/wiki/%E6%B7%B7%E6%B7%86%E9%85%8D%E7%BD%AE)
+- [请参考更多常见问题](https://github.com/yjfnypeu/Router-RePlugin/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 
 
